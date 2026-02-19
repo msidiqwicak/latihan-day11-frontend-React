@@ -1,0 +1,33 @@
+.app {
+    
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.header {
+    width: 213%;
+    padding: 1rem 2rem;
+    background-color:  #bfb395;
+    font-size: larger;
+}
+
+h4 {
+    padding: 1rem 2rem;
+}
+
+
+.footer {
+    width: 213%;
+    padding: 1rem 2rem;
+    background-color: #bfb395;
+}
+
+.main {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
