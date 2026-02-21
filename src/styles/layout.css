@@ -7,7 +7,7 @@
 }
 
 .header {
-    width: 213%;
+    width: 100%;
     padding: 1rem 2rem;
     background-color:  #bfb395;
     font-size: larger;
@@ -19,15 +19,79 @@ h4 {
 
 
 .footer {
-    width: 213%;
-    padding: 1rem 2rem;
-    background-color: #bfb395;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #ffffff; 
+    margin: 10px;
 }
+
+
 
 .main {
     width: 100%;
-    flex: 1;
+    flex: 1.5;
     display: flex;
     flex-direction: column;
     gap: 6rem;
+    min-height: 50vh; 
+}
+
+.hero {
+  min-height: 50vh; 
+  
+}
+
+.about {
+    min-height: 50vh; 
+}
+
+
+/* ------------------------------- portofolio ------------------------------- */
+.portfolio {
+  padding: 80px 100px;
+  min-height: 50vh; 
+
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+  font-size: 28px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 100px
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 25px;
+}
+
+.card p {
+  color: gray;
+  font-size: 10px;
+}
+
+img {
+  float:right;
+  border-radius: 50px;
+  box-shadow:10px 10px rgba(126, 118, 118, 0.15);
+  transition: 1s ease;
+}
+
+
+.mainImage {
+  border-radius: 50%;
+
 }

@@ -7,11 +7,27 @@ type Props = {
 export default function MainLayout({ children }: Props) {
   return (
     <div className="app">
-      <header className="header">My Profile</header>
+      <header>
+        <nav className="navigation">
+          <div className="myProfile">My Profile</div>
+
+          <ul className="navigation-links">
+            <li>
+              <a href="#">Home</a>
+            </li>
+            <li>
+              <a href="#">About</a>
+            </li>
+            <li>
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
       <br />
       <br />
-        <h4>Welcome</h4>
-        <main className="main">{children}</main>
+      
+      <main className="main">{children}</main>
       <footer className="footer">Thank You</footer>
     </div>
   );
